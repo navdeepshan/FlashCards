@@ -31,6 +31,26 @@ npm run build
 
 The built files will be in the `dist` directory.
 
+### Running Tests
+
+Run end-to-end tests with Playwright:
+
+```bash
+# Run all tests
+npm run test:e2e
+
+# Run tests in UI mode (interactive)
+npm run test:e2e:ui
+
+# Run tests in headed mode (see browser)
+npm run test:e2e:headed
+
+# Run tests in debug mode
+npm run test:e2e:debug
+```
+
+See `e2e/README.md` for more details about testing.
+
 ## Project Structure
 
 ```
