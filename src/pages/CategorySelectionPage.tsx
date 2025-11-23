@@ -16,9 +16,12 @@ function CategorySelectionPage({ mode }: CategorySelectionPageProps) {
   const categories = ['animals', 'food', 'verbs'] as const;
 
   const handleCategorySelect = (category: string) => {
-    // For now, just navigate back - this will be implemented in Phase 2
-    console.log(`Selected category: ${category} for mode: ${mode}`);
-    // TODO: Navigate to study/quiz session in Phase 2
+    if (mode === 'study') {
+      navigate(`/study/session?category=${category}`);
+    } else {
+      // Quiz mode will be implemented in Phase 4
+      console.log(`Selected category for quiz: ${category}`);
+    }
   };
 
   return (
